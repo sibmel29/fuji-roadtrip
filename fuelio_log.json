@@ -309,6 +309,15 @@
       "cost": 50.0,
       "note": "Towards Sahaja",
       "id": "4403a5b56b5c"
+    },
+    {
+      "date": "2026-11-23",
+      "odometer": 163843,
+      "source": "macrodroid",
+      "liters": 28.0,
+      "cost": 53.0,
+      "note": "After sahaja",
+      "id": "6fbe504ae55a"
     }
   ]
 }

@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-11-20T08:34:56Z",
+  "updated_at": "2026-11-23T02:21:41Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 76,
-  "current_odo": 163639,
+  "entries_count": 77,
+  "current_odo": 163843,
   "trip_start_odo": 144243,
-  "trip_distance_km": 19396,
+  "trip_distance_km": 19600,
   "latest_entry": {
-    "date": "2026-11-20",
-    "odometer": 163639,
-    "liters": 26.0,
-    "cost": 50.0,
-    "note": "Towards Sahaja",
+    "date": "2026-11-23",
+    "odometer": 163843,
+    "liters": 28.0,
+    "cost": 53.0,
+    "note": "After sahaja",
     "source": "macrodroid",
-    "id": "4403a5b56b5c"
+    "id": "6fbe504ae55a"
   },
   "history": [
+    {
+      "date": "2026-11-23",
+      "odometer": 163843,
+      "liters": 28.0,
+      "cost": 53.0,
+      "note": "After sahaja",
+      "source": "macrodroid",
+      "id": "6fbe504ae55a"
+    },
     {
       "date": "2026-11-20",
       "odometer": 163639,
@@ -220,21 +229,12 @@
       "note": "KATHERINE",
       "source": "macrodroid",
       "id": "9bbe78ee159e"
-    },
-    {
-      "date": "2026-09-08",
-      "odometer": 155330,
-      "liters": 48.88,
-      "cost": 110.0,
-      "note": "Daly watets",
-      "source": "macrodroid",
-      "id": "3bb08881f311"
     }
   ],
   "fuel": {
-    "fills": 59,
-    "liters": 2336.8,
-    "cost": 5191.17,
+    "fills": 60,
+    "liters": 2364.8,
+    "cost": 5244.17,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }
