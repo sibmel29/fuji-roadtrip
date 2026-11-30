@@ -318,6 +318,15 @@
       "cost": 53.0,
       "note": "After sahaja",
       "id": "6fbe504ae55a"
+    },
+    {
+      "date": "2026-12-01",
+      "odometer": 164235,
+      "source": "macrodroid",
+      "liters": 53.0,
+      "cost": 95.0,
+      "note": "Perth",
+      "id": "c50e3141331c"
     }
   ]
 }
