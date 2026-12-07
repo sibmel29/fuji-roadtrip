@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-11-30T23:16:23Z",
+  "updated_at": "2026-12-07T02:25:18Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 78,
-  "current_odo": 164235,
+  "entries_count": 79,
+  "current_odo": 164532,
   "trip_start_odo": 144243,
-  "trip_distance_km": 19992,
+  "trip_distance_km": 20289,
   "latest_entry": {
-    "date": "2026-12-01",
-    "odometer": 164235,
-    "liters": 53.0,
-    "cost": 95.0,
-    "note": "Perth",
+    "date": "2026-12-07",
+    "odometer": 164532,
+    "liters": 41.0,
+    "cost": 71.0,
+    "note": "Australind",
     "source": "macrodroid",
-    "id": "c50e3141331c"
+    "id": "759324a209e8"
   },
   "history": [
+    {
+      "date": "2026-12-07",
+      "odometer": 164532,
+      "liters": 41.0,
+      "cost": 71.0,
+      "note": "Australind",
+      "source": "macrodroid",
+      "id": "759324a209e8"
+    },
     {
       "date": "2026-12-01",
       "odometer": 164235,
@@ -220,21 +229,12 @@
       "note": "Timber Creek",
       "source": "macrodroid",
       "id": "8219992f5030"
-    },
-    {
-      "date": "2026-09-12",
-      "odometer": 155874,
-      "liters": 26.89,
-      "cost": 58.41,
-      "note": "KATHERINE",
-      "source": "macrodroid",
-      "id": "dfc1513cde78"
     }
   ],
   "fuel": {
-    "fills": 61,
-    "liters": 2417.8,
-    "cost": 5339.17,
+    "fills": 62,
+    "liters": 2458.8,
+    "cost": 5410.17,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }
