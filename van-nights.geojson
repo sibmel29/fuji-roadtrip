@@ -18,6 +18,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          115.034502,
+          -33.563793
+        ]
+      },
+      "properties": {
+        "id": "2026-12-08-np-quiet-night",
+        "type": "van-night",
+        "profile": "manual",
+        "source_profile": "manual",
+        "source_profiles": [
+          "manual"
+        ],
+        "title": "NP quiet night",
+        "first_night": "2026-12-08",
+        "last_night": "2026-12-08",
+        "night_count": 1,
+        "nights": [
+          "2026-12-08"
+        ],
+        "note": "",
+        "vibe": "A little exposed to other track users ",
+        "facilities": "reception ",
+        "warnings": "sandy",
+        "published": true,
+        "created_at": "2026-12-07T23:43:25.166154+00:00",
+        "source_mobile_id": "b04d3adb213497bff5c169de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           115.687052,
           -32.271167
         ]
