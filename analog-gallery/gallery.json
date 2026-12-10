@@ -1,5 +1,581 @@
 [
   {
+    "id": "issue-76-1",
+    "title": "Boodjamulla - Lawn Hill gorge",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-1.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-1.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-2",
+    "title": "Vanlife",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-2.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-2.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-3",
+    "title": "Purnululu - Bungle Bungle Range",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-3.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-3.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-4",
+    "title": "Purnululu - Bungle Bungle Range",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-4.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-4.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-5",
+    "title": "Lizzard",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-5.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-5.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-6",
+    "title": "Purnululu - Bungle Bungle Range",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-6.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-6.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-7",
+    "title": "Lawn Hill waterfall",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-7.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-7.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-8",
+    "title": "Quarry",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-8.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-8.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-9",
+    "title": "Simon lawnhill",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-9.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-9.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-10",
+    "title": "Quarry",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-10.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-10.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-11",
+    "title": "Canoe Lawnhill",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-11.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-11.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-12",
+    "title": "James Price - Broome",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-12.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-12.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-13",
+    "title": "Bori LawnHill",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-13.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-13.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-14",
+    "title": "Red rocks - Karanjini",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-14.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-14.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-15",
+    "title": "Canoe - Lawnhill",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-15.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-15.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-16",
+    "title": "Mt Bruce - Karanjini",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-16.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-16.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-17",
+    "title": "Lawnhill Canoe",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-17.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-17.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-18",
+    "title": "Lizzard",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-18.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-18.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-19",
+    "title": "Mt Bruce - Karanjini",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-19.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-19.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-20",
+    "title": "Peacoc",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-20.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-20.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-21",
+    "title": "Yardie Creek",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-21.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-21.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-22",
+    "title": "Fishing LawnHill",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-22.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-22.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-23",
+    "title": "Dune and rocks",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-23.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-23.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-24",
+    "title": "Termite Mound",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-24.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-24.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-25",
+    "title": "Shallow waters",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-25.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-25.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-26",
+    "title": "Edith Falls",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-26.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-26.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-27",
+    "title": "Yardie Creek - Osprey",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-27.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-27.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-28",
+    "title": "Kalbari",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-28.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-28.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-29",
+    "title": "Yardie Creek",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-29.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-29.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-30",
+    "title": "Fuji Bori",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-30.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-30.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-31",
+    "title": "Palm trees on rocks",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-31.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-31.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-32",
+    "title": "Tracks south of Coral Bay",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-32.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-32.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-33",
+    "title": "Kalbarri",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-33.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-33.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-34",
+    "title": "Getting lost on the tracks",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-34.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-34.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-35",
+    "title": "Katherine Gorge",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-35.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-35.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-36",
+    "title": "Horrocks",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-36.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-36.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-37",
+    "title": "Keep River National Park",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-37.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-37.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-38",
+    "title": "Horrocks",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-38.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-38.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-39",
+    "title": "Keep River",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-39.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-39.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-40",
+    "title": "Shell beach - Shark Bay",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-40.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-40.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-41",
+    "title": "Boab",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-41.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-41.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-42",
+    "title": "Cape Peron - Shark Bay",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-42.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-42.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-43",
+    "title": "Three Boabs",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-43.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-43.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-44",
+    "title": "Cape Peron - Shark Bay",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-44.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-44.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-45",
+    "title": "Mirima National Park - Kununurra",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-45.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-45.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-46",
+    "title": "Karanjini",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-46.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-46.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-47",
+    "title": "Mirima National Park - Kununurra",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-47.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-47.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-48",
+    "title": "Kalbarri",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-48.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-48.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-49",
+    "title": "Kangoroos - Kalbarri",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-49.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-49.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-50",
+    "title": "Frilled Neck Lizzard",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-50.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-50.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-51",
+    "title": "Coastline",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-51.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-51.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-52",
+    "title": "Frilled Neck closeup",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-52.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-52.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-53",
+    "title": "Coastline",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-53.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-53.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-54",
+    "title": "Emma Gorge - El Questro",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-54.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-54.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-55",
+    "title": "The Pink Lake",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-55.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-55.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-56",
+    "title": "Zebedee - El Questro",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-56.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-56.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-57",
+    "title": "Pancakes after the surf",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-57.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-57.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-58",
+    "title": "Zebedee",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-58.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-58.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-59",
+    "title": "Beach Walks",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-59.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-59.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-60",
+    "title": "Emma Gorge",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-60.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-60.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-61",
+    "title": "The Pinnacle Desert",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-61.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-61.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-62",
+    "title": "Champagne Springs - El Questro",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-62.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-62.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-63",
+    "title": "Bo profile",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-63.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-63.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
+    "id": "issue-76-64",
+    "title": "NorthWest - On the road 64",
+    "date": "",
+    "src": "analog-gallery/web/issue-76-64.jpg",
+    "thumb": "analog-gallery/thumbs/issue-76-64.jpg",
+    "source_issue": "76",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/76"
+  },
+  {
     "id": "issue-53-1",
     "title": "Rock Wallaby - Magnetic Island",
     "date": "",
