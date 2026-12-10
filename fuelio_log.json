@@ -336,6 +336,15 @@
       "cost": 71.0,
       "note": "Australind",
       "id": "759324a209e8"
+    },
+    {
+      "date": "2026-12-10",
+      "odometer": 164782,
+      "source": "macrodroid",
+      "liters": 34.0,
+      "cost": 66.0,
+      "note": "Bunbury",
+      "id": "f35bd7f87bbf"
     }
   ]
 }

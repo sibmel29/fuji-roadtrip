@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-07T02:25:18Z",
+  "updated_at": "2026-12-10T03:52:46Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 79,
-  "current_odo": 164532,
+  "entries_count": 80,
+  "current_odo": 164782,
   "trip_start_odo": 144243,
-  "trip_distance_km": 20289,
+  "trip_distance_km": 20539,
   "latest_entry": {
-    "date": "2026-12-07",
-    "odometer": 164532,
-    "liters": 41.0,
-    "cost": 71.0,
-    "note": "Australind",
+    "date": "2026-12-10",
+    "odometer": 164782,
+    "liters": 34.0,
+    "cost": 66.0,
+    "note": "Bunbury",
     "source": "macrodroid",
-    "id": "759324a209e8"
+    "id": "f35bd7f87bbf"
   },
   "history": [
+    {
+      "date": "2026-12-10",
+      "odometer": 164782,
+      "liters": 34.0,
+      "cost": 66.0,
+      "note": "Bunbury",
+      "source": "macrodroid",
+      "id": "f35bd7f87bbf"
+    },
     {
       "date": "2026-12-07",
       "odometer": 164532,
@@ -220,21 +229,12 @@
       "note": "Halls Creek after Purnu",
       "source": "macrodroid",
       "id": "b9d5a28d8ad0"
-    },
-    {
-      "date": "2026-09-13",
-      "odometer": 156171,
-      "liters": 40.6,
-      "cost": 97.4,
-      "note": "Timber Creek",
-      "source": "macrodroid",
-      "id": "8219992f5030"
     }
   ],
   "fuel": {
-    "fills": 62,
-    "liters": 2458.8,
-    "cost": 5410.17,
+    "fills": 63,
+    "liters": 2492.8,
+    "cost": 5476.17,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }
