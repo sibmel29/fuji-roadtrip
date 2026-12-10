@@ -1,5 +1,34 @@
 [
   {
+    "id": "three-bears",
+    "type": "surf",
+    "title": "Three Bears",
+    "date": "2026-12-08",
+    "coordinates": [
+      -119.6982272,
+      45.8353938
+    ],
+    "marker": "surf",
+    "summary": "Good day for it!",
+    "body": [
+      "Surfers back in the days had a lot of fun naming the spots!\nThis one is called Three Bears, because there are three waves called \"Baby bear\", \"Mama Bear\", \"Papa bear\". \nSpent 1,5 h riding the very cute \"baby bear\", that once again was giving a beautiful ride on the right, with bigger sets at 1.2m. \nAlso got a chance to share conversation with local older guys, 72, and 63 years old, legends!"
+    ],
+    "images": [],
+    "tags": [
+      "surf"
+    ],
+    "details": {
+      "Surf spot": "Three Bears",
+      "Wave size": "1 m",
+      "Wind": "Offshore",
+      "Rating": "4/5",
+      "Crowd": "Quiet, three on the spot"
+    },
+    "published": true,
+    "source_issue": "73",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/73"
+  },
+  {
     "id": "half-way-to-the-moon",
     "type": "surf",
     "title": "Half Way to the Moon",
