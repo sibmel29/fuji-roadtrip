@@ -1,5 +1,32 @@
 [
   {
+    "id": "buff-bream",
+    "type": "fishing",
+    "title": "Buff Bream",
+    "date": "2026-12-09",
+    "coordinates": [
+      -78.1367655,
+      38.69313855
+    ],
+    "marker": "fish",
+    "summary": "Three little fishes, in my stomach.",
+    "body": [
+      "These aren't the most prized fishes in this ocean, but I like them. Ceviche or butter fried for a tortilla wrap, it all works fine."
+    ],
+    "images": [],
+    "tags": [
+      "fishing"
+    ],
+    "details": {
+      "Spot name": "Three Bears",
+      "Kept or released": "released",
+      "Bait or lure": "Spearfishing"
+    },
+    "published": true,
+    "source_issue": "74",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/74"
+  },
+  {
     "id": "rock-cod",
     "type": "fishing",
     "title": "Rock cod",
