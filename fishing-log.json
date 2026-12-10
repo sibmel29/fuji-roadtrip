@@ -1,5 +1,31 @@
 [
   {
+    "id": "cuttlefish-and-redlip",
+    "type": "fishing",
+    "title": "Cuttlefish, and Redlip",
+    "date": "2026-12-09",
+    "coordinates": [
+      -104.808448,
+      41.12453335
+    ],
+    "marker": "fish",
+    "summary": "What a spot!",
+    "body": [
+      "Wonderful spot to dive in, beautiful surroundings."
+    ],
+    "images": [],
+    "tags": [
+      "fishing"
+    ],
+    "details": {
+      "Spot name": "Shelly Bay",
+      "Kept or released": "kept"
+    },
+    "published": true,
+    "source_issue": "75",
+    "source_url": "https://github.com/sibmel29/fuji-roadtrip/issues/75"
+  },
+  {
     "id": "buff-bream",
     "type": "fishing",
     "title": "Buff Bream",
