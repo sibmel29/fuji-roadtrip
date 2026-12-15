@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-10T03:52:46Z",
+  "updated_at": "2026-12-15T00:17:07Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 80,
-  "current_odo": 164782,
+  "entries_count": 81,
+  "current_odo": 165082,
   "trip_start_odo": 144243,
-  "trip_distance_km": 20539,
+  "trip_distance_km": 20839,
   "latest_entry": {
-    "date": "2026-12-10",
-    "odometer": 164782,
-    "liters": 34.0,
-    "cost": 66.0,
-    "note": "Bunbury",
+    "date": "2026-12-15",
+    "odometer": 165082,
+    "liters": 10.0,
+    "cost": 20.0,
+    "note": "Dwellingup",
     "source": "macrodroid",
-    "id": "f35bd7f87bbf"
+    "id": "de5d1b81ebfb"
   },
   "history": [
+    {
+      "date": "2026-12-15",
+      "odometer": 165082,
+      "liters": 10.0,
+      "cost": 20.0,
+      "note": "Dwellingup",
+      "source": "macrodroid",
+      "id": "de5d1b81ebfb"
+    },
     {
       "date": "2026-12-10",
       "odometer": 164782,
@@ -220,21 +229,12 @@
       "note": "Fritzroy Crossing",
       "source": "macrodroid",
       "id": "2fd388740523"
-    },
-    {
-      "date": "2026-09-19",
-      "odometer": 157329,
-      "liters": 58.34,
-      "cost": 158.0,
-      "note": "Halls Creek after Purnu",
-      "source": "macrodroid",
-      "id": "b9d5a28d8ad0"
     }
   ],
   "fuel": {
-    "fills": 63,
-    "liters": 2492.8,
-    "cost": 5476.17,
+    "fills": 64,
+    "liters": 2502.8,
+    "cost": 5496.17,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }
