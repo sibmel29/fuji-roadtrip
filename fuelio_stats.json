@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-15T00:17:07Z",
+  "updated_at": "2026-12-16T09:22:19Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 81,
-  "current_odo": 165082,
+  "entries_count": 82,
+  "current_odo": 165202,
   "trip_start_odo": 144243,
-  "trip_distance_km": 20839,
+  "trip_distance_km": 20959,
   "latest_entry": {
-    "date": "2026-12-15",
-    "odometer": 165082,
-    "liters": 10.0,
-    "cost": 20.0,
-    "note": "Dwellingup",
+    "date": "2026-12-16",
+    "odometer": 165202,
+    "liters": 45.0,
+    "cost": 80.9,
+    "note": "Perth",
     "source": "macrodroid",
-    "id": "de5d1b81ebfb"
+    "id": "10e1b3fd5e01"
   },
   "history": [
+    {
+      "date": "2026-12-16",
+      "odometer": 165202,
+      "liters": 45.0,
+      "cost": 80.9,
+      "note": "Perth",
+      "source": "macrodroid",
+      "id": "10e1b3fd5e01"
+    },
     {
       "date": "2026-12-15",
       "odometer": 165082,
@@ -220,21 +229,12 @@
       "note": "Broome",
       "source": "macrodroid",
       "id": "eff1329974d3"
-    },
-    {
-      "date": "2026-09-20",
-      "odometer": 157648,
-      "liters": 39.93,
-      "cost": 106.15,
-      "note": "Fritzroy Crossing",
-      "source": "macrodroid",
-      "id": "2fd388740523"
     }
   ],
   "fuel": {
-    "fills": 64,
-    "liters": 2502.8,
-    "cost": 5496.17,
+    "fills": 65,
+    "liters": 2547.8,
+    "cost": 5577.07,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }

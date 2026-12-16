@@ -354,6 +354,15 @@
       "cost": 20.0,
       "note": "Dwellingup",
       "id": "de5d1b81ebfb"
+    },
+    {
+      "date": "2026-12-16",
+      "odometer": 165202,
+      "source": "macrodroid",
+      "liters": 45.0,
+      "cost": 80.9,
+      "note": "Perth",
+      "id": "10e1b3fd5e01"
     }
   ]
 }
