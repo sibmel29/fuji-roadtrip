@@ -363,6 +363,15 @@
       "cost": 80.9,
       "note": "Perth",
       "id": "10e1b3fd5e01"
+    },
+    {
+      "date": "2026-12-19",
+      "odometer": 165513,
+      "source": "macrodroid",
+      "liters": 43.0,
+      "cost": 78.0,
+      "note": "Australind",
+      "id": "db51e9224b75"
     }
   ]
 }

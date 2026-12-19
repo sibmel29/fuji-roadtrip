@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-16T09:22:19Z",
+  "updated_at": "2026-12-19T07:45:54Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 82,
-  "current_odo": 165202,
+  "entries_count": 83,
+  "current_odo": 165513,
   "trip_start_odo": 144243,
-  "trip_distance_km": 20959,
+  "trip_distance_km": 21270,
   "latest_entry": {
-    "date": "2026-12-16",
-    "odometer": 165202,
-    "liters": 45.0,
-    "cost": 80.9,
-    "note": "Perth",
+    "date": "2026-12-19",
+    "odometer": 165513,
+    "liters": 43.0,
+    "cost": 78.0,
+    "note": "Australind",
     "source": "macrodroid",
-    "id": "10e1b3fd5e01"
+    "id": "db51e9224b75"
   },
   "history": [
+    {
+      "date": "2026-12-19",
+      "odometer": 165513,
+      "liters": 43.0,
+      "cost": 78.0,
+      "note": "Australind",
+      "source": "macrodroid",
+      "id": "db51e9224b75"
+    },
     {
       "date": "2026-12-16",
       "odometer": 165202,
@@ -220,21 +229,12 @@
       "note": "Broome",
       "source": "macrodroid",
       "id": "6edf6c60de91"
-    },
-    {
-      "date": "2026-09-22",
-      "odometer": 158115,
-      "liters": 61.43,
-      "cost": 163.1,
-      "note": "Broome",
-      "source": "macrodroid",
-      "id": "eff1329974d3"
     }
   ],
   "fuel": {
-    "fills": 65,
-    "liters": 2547.8,
-    "cost": 5577.07,
+    "fills": 66,
+    "liters": 2590.8,
+    "cost": 5655.07,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }
