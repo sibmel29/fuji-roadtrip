@@ -18,6 +18,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          114.997849,
+          -33.972831
+        ]
+      },
+      "properties": {
+        "id": "2026-12-23-sankys-beach-car-park",
+        "type": "van-night",
+        "profile": "manual",
+        "source_profile": "manual",
+        "source_profiles": [
+          "manual"
+        ],
+        "title": "Sankys beach car park",
+        "first_night": "2026-12-23",
+        "last_night": "2026-12-23",
+        "night_count": 1,
+        "nights": [
+          "2026-12-23"
+        ],
+        "note": "Sick days",
+        "vibe": "Most amazing spot ever ",
+        "facilities": "Cell ",
+        "warnings": "4WD - big ranger risk ",
+        "published": true,
+        "created_at": "2026-12-22T22:24:43.133467+00:00",
+        "source_mobile_id": "d91dc6a5653e4c268f34d9e2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           115.017737,
           -33.784673
         ]
