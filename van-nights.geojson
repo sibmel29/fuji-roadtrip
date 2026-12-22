@@ -18,6 +18,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          115.017737,
+          -33.784673
+        ]
+      },
+      "properties": {
+        "id": "2026-12-22-bushland-near-graceton",
+        "type": "van-night",
+        "profile": "manual",
+        "source_profile": "manual",
+        "source_profiles": [
+          "manual"
+        ],
+        "title": "Bushland near Graceton",
+        "first_night": "2026-12-22",
+        "last_night": "2026-12-22",
+        "night_count": 1,
+        "nights": [
+          "2026-12-22"
+        ],
+        "note": "Such good night ",
+        "vibe": "bush, soft sand",
+        "facilities": "Some reception ",
+        "warnings": "Some soft sand, 4wd better ",
+        "published": true,
+        "created_at": "2026-12-22T00:11:39.567328+00:00",
+        "source_mobile_id": "296b1013bfd1b9df8043268e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           115.159457,
           -33.722506
         ]
