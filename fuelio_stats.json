@@ -1,23 +1,32 @@
 {
-  "updated_at": "2026-12-19T07:45:54Z",
+  "updated_at": "2026-12-23T03:41:42Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 83,
-  "current_odo": 165513,
+  "entries_count": 84,
+  "current_odo": 165851,
   "trip_start_odo": 144243,
-  "trip_distance_km": 21270,
+  "trip_distance_km": 21608,
   "latest_entry": {
-    "date": "2026-12-19",
-    "odometer": 165513,
-    "liters": 43.0,
-    "cost": 78.0,
-    "note": "Australind",
+    "date": "2026-12-23",
+    "odometer": 165851,
+    "liters": 49.0,
+    "cost": 97.0,
+    "note": "Margaret River",
     "source": "macrodroid",
-    "id": "db51e9224b75"
+    "id": "aa4c85cdb565"
   },
   "history": [
+    {
+      "date": "2026-12-23",
+      "odometer": 165851,
+      "liters": 49.0,
+      "cost": 97.0,
+      "note": "Margaret River",
+      "source": "macrodroid",
+      "id": "aa4c85cdb565"
+    },
     {
       "date": "2026-12-19",
       "odometer": 165513,
@@ -220,21 +229,12 @@
       "note": "test area after Broome",
       "source": "macrodroid",
       "id": "2603a36665d3"
-    },
-    {
-      "date": "2026-09-28",
-      "odometer": 158533,
-      "liters": 60.03,
-      "cost": 162.0,
-      "note": "Broome",
-      "source": "macrodroid",
-      "id": "6edf6c60de91"
     }
   ],
   "fuel": {
-    "fills": 66,
-    "liters": 2590.8,
-    "cost": 5655.07,
+    "fills": 67,
+    "liters": 2639.8,
+    "cost": 5752.07,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }

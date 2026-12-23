@@ -372,6 +372,15 @@
       "cost": 78.0,
       "note": "Australind",
       "id": "db51e9224b75"
+    },
+    {
+      "date": "2026-12-23",
+      "odometer": 165851,
+      "source": "macrodroid",
+      "liters": 49.0,
+      "cost": 97.0,
+      "note": "Margaret River",
+      "id": "aa4c85cdb565"
     }
   ]
 }
