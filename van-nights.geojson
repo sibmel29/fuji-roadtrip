@@ -18,6 +18,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          115.035401,
+          -34.265811
+        ]
+      },
+      "properties": {
+        "id": "2026-12-26-elephant-rock",
+        "type": "van-night",
+        "profile": "manual",
+        "source_profile": "manual",
+        "source_profiles": [
+          "manual"
+        ],
+        "title": "Elephant Rock",
+        "first_night": "2026-12-26",
+        "last_night": "2026-12-26",
+        "night_count": 1,
+        "nights": [
+          "2026-12-26"
+        ],
+        "note": "beautiful sunset, storm passing",
+        "vibe": "Magic",
+        "facilities": "Nada ",
+        "warnings": "hardcore 4wd, soft sand ",
+        "published": true,
+        "created_at": "2026-12-26T01:31:40.392127+00:00",
+        "source_mobile_id": "d2ce04457a74dffece032596"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           114.997849,
           -33.972831
         ]
