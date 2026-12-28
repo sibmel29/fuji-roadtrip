@@ -381,6 +381,13 @@
       "cost": 97.0,
       "note": "Margaret River",
       "id": "aa4c85cdb565"
+    },
+    {
+      "date": "2026-12-28",
+      "odometer": 166017,
+      "source": "macrodroid",
+      "note": "karidale",
+      "id": "e7371b90889e"
     }
   ]
 }

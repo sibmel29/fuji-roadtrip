@@ -1,23 +1,28 @@
 {
-  "updated_at": "2026-12-23T03:41:42Z",
+  "updated_at": "2026-12-28T09:36:48Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 84,
-  "current_odo": 165851,
+  "entries_count": 85,
+  "current_odo": 166017,
   "trip_start_odo": 144243,
-  "trip_distance_km": 21608,
+  "trip_distance_km": 21774,
   "latest_entry": {
-    "date": "2026-12-23",
-    "odometer": 165851,
-    "liters": 49.0,
-    "cost": 97.0,
-    "note": "Margaret River",
+    "date": "2026-12-28",
+    "odometer": 166017,
+    "note": "karidale",
     "source": "macrodroid",
-    "id": "aa4c85cdb565"
+    "id": "e7371b90889e"
   },
   "history": [
+    {
+      "date": "2026-12-28",
+      "odometer": 166017,
+      "note": "karidale",
+      "source": "macrodroid",
+      "id": "e7371b90889e"
+    },
     {
       "date": "2026-12-23",
       "odometer": 165851,
@@ -220,15 +225,6 @@
       "note": "Autski",
       "source": "macrodroid",
       "id": "afbdfbb27f02"
-    },
-    {
-      "date": "2026-09-29",
-      "odometer": 158760,
-      "liters": 19.0,
-      "cost": 60.0,
-      "note": "test area after Broome",
-      "source": "macrodroid",
-      "id": "2603a36665d3"
     }
   ],
   "fuel": {
