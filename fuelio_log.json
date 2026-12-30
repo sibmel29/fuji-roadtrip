@@ -388,6 +388,15 @@
       "source": "macrodroid",
       "note": "karidale",
       "id": "e7371b90889e"
+    },
+    {
+      "date": "2026-12-30",
+      "odometer": 166466,
+      "source": "macrodroid",
+      "liters": 20.0,
+      "cost": 40.0,
+      "note": "Denmark",
+      "id": "070fe336f35b"
     }
   ]
 }

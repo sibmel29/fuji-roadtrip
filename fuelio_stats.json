@@ -1,21 +1,32 @@
 {
-  "updated_at": "2026-12-28T09:36:48Z",
+  "updated_at": "2026-12-30T11:59:24Z",
   "source_files": [
     "fuelio/exports/vehicle-1-sync.csv",
     "macrodroid"
   ],
-  "entries_count": 85,
-  "current_odo": 166017,
+  "entries_count": 86,
+  "current_odo": 166466,
   "trip_start_odo": 144243,
-  "trip_distance_km": 21774,
+  "trip_distance_km": 22223,
   "latest_entry": {
-    "date": "2026-12-28",
-    "odometer": 166017,
-    "note": "karidale",
+    "date": "2026-12-30",
+    "odometer": 166466,
+    "liters": 20.0,
+    "cost": 40.0,
+    "note": "Denmark",
     "source": "macrodroid",
-    "id": "e7371b90889e"
+    "id": "070fe336f35b"
   },
   "history": [
+    {
+      "date": "2026-12-30",
+      "odometer": 166466,
+      "liters": 20.0,
+      "cost": 40.0,
+      "note": "Denmark",
+      "source": "macrodroid",
+      "id": "070fe336f35b"
+    },
     {
       "date": "2026-12-28",
       "odometer": 166017,
@@ -216,21 +227,12 @@
       "note": "Tom Price",
       "source": "macrodroid",
       "id": "0b98bdd58d47"
-    },
-    {
-      "date": "2026-09-30",
-      "odometer": 159485,
-      "liters": 32.13,
-      "cost": 85.75,
-      "note": "Autski",
-      "source": "macrodroid",
-      "id": "afbdfbb27f02"
     }
   ],
   "fuel": {
-    "fills": 67,
-    "liters": 2639.8,
-    "cost": 5752.07,
+    "fills": 68,
+    "liters": 2659.8,
+    "cost": 5792.07,
     "average_l_per_100km": 14.12,
     "distance_km": null
   }
