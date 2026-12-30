@@ -18,6 +18,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          117.330613,
+          -35.031016
+        ]
+      },
+      "properties": {
+        "id": "2026-12-31-crusoe-beach",
+        "type": "van-night",
+        "profile": "manual",
+        "source_profile": "manual",
+        "source_profiles": [
+          "manual"
+        ],
+        "title": "Crusoe Beach",
+        "first_night": "2026-12-31",
+        "last_night": "2026-12-31",
+        "night_count": 1,
+        "nights": [
+          "2026-12-31"
+        ],
+        "note": "",
+        "vibe": "Beautiful and calm inlet. Park before the water, as fisherman come early.",
+        "facilities": "Cell",
+        "warnings": "Rangers",
+        "published": true,
+        "created_at": "2026-12-30T23:43:52.492015+00:00",
+        "source_mobile_id": "6c65f4391b29e24652843800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           116.524592,
           -35.003831
         ]
